@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"/Users/twcch/My Drive/My Core/2. Academics/國立成功大學工程科學系博士/重要文件/活頁簿1.xlsx\")",
+      "Bash(python3 -c \"import openpyxl; print\\(openpyxl.__version__\\)\")",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
