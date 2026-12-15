@@ -4,7 +4,7 @@
 
 ## About Me
 
-- Ph.D. Candidate, Information Engineering and Applications Group, Department of Engineering Science, National Cheng Kung University (NCKU), Taiwan
+- Ph.D. Candidate, Dept. of Engineering Science (CS & Applications), National Cheng Kung University (NCKU), Taiwan
 - Specialty
     - Deep Learning (DL) Model and Algorithm Development
     - Natural Language Processing (NLP) and Large Language Model (LLM) Application Development
