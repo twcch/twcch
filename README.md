@@ -5,8 +5,6 @@
 ## About Me
 
 - Ph.D. Candidate, Dept. of Engineering Science (CS & Applications), NCKU
-- Master's Degree, Dept. of Insurance and Finance, NTCUST
-- Bachelor's Degree, Dept. of Insurance and Finance, NTCUST
 
 ## Specialties
 
