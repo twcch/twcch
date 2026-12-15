@@ -9,8 +9,6 @@
     - Deep Learning Model and Algorithm Development
     - Natural Language Processing and Large Language Model Application Development
     - Software Engineering and System Integration
-    - Business Analysis and Requirements Management
-    - Project Management and Execution
 
 ## Skills
 
