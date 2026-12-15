@@ -5,7 +5,10 @@
 ## About Me
 
 - Ph.D. candidate at National Cheng Kung University, Taiwan
-- Specialty: Machine Learning, Deep Learning, Time Series Forecasting, Natural Language Processing, and Large Language Models
+- Specialty
+    - Deep Learning Model and Algorithm Development
+    - Natural Language Processing and Large Language Model Application Development
+    - Software Engineering and System Integration
 
 ## Skills
 
