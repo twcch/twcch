@@ -4,9 +4,9 @@
 
 ## About Me
 
-- Ph.D. Candidate, Dept. of Engineering Science (CS & Applications), National Cheng Kung University, Tainan, Taiwan
-- Master's Degree, Dept. of Insurance and Finance, National Taichung University of Science and Technology, Taichung, Taiwan
-- Bachelor's Degree, Dept. of Insurance and Finance, National Taichung University of Science and Technology, Taichung, Taiwan
+- Ph.D. Candidate, Dept. of Engineering Science (CS & Applications), NCKU
+- Master's Degree, Dept. of Insurance and Finance, NTCUST
+- Bachelor's Degree, Dept. of Insurance and Finance, NTCUST
 
 ## Specialties
 
